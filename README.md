@@ -3,7 +3,7 @@
 Aplikasi web manajemen perpustakaan: data buku & kategori, anggota, serta pencatatan peminjaman dan pengembalian.
 Dibuat dengan HTML5, CSS3 native, PHP Native (tanpa framework), dan MySQL (mysqli).
 
-**Pembuat:** Daiva Rafa Arkandisa | NIM 2511102441240 | Kelas N2 | Teknik Informatika, Universitas Muhammadiyah Kalimantan Timur
+**Pembuat:** Daiva Rafa Arkandisa | NIM 2511102441240 | Kelas B | Teknik Informatika, Universitas Muhammadiyah Kalimantan Timur
 
 ## Fitur
 - Register, login, logout (`$_SESSION`, `password_hash()` / `password_verify()`)
